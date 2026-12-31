@@ -429,6 +429,7 @@ footer {
 .legal table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14.5px; }
 .legal th, .legal td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--hairline); }
 .legal th { color: var(--ink); font-weight: 600; }
+.legal td a { overflow-wrap: anywhere; }
 
 /* ---------- Support ---------- */
 .support-card {
