@@ -38,7 +38,7 @@
     <header class="page-header">
       <span class="mono"></span>
       <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: December 18, 2026</p>
+      <p class="meta">Last updated: January 2, 2027</p>
     </header>
 
     <div class="legal">
@@ -59,9 +59,11 @@
       <ul>
         <li><strong>Guitar, bass, and ukulele tabs</strong> — the musical notation you write in the app</li>
         <li><strong>Song sections, lyrics, and project settings</strong> — all project data you create</li>
-        <li><strong>Audio recordings</strong> — vocal and instrument takes you record through the app</li>
+        <li><strong>Audio recordings</strong> — vocal and instrument takes you record through the app, and details about them such as their name, length, and notes. Section 5 explains which recordings stay on your phone and which are stored online.</li>
         <li><strong>Imported audio files</strong> — files you import from your device into the Audio Library</li>
-        <li><strong>Studio arrangements</strong> — how you arrange your recordings in the Studio</li>
+        <li><strong>Studio arrangements and songs</strong> — how you arrange your recordings in the Studio, and the songs you save from it</li>
+        <li><strong>Bands</strong> — the name, color, and optional cover picture of a band you create</li>
+        <li><strong>Sharing details</strong> — who you shared a recording or file with, whether their phone has received it, and whether they asked for it again</li>
       </ul>
       <h3>App Usage (reminders)</h3>
       <p>BandFrame can send optional reminders to come back to your music. When you turn reminders on or off, and when you open the app by tapping a reminder, we record that event (which reminder, and when) with your account. We use this only to understand whether reminders are helpful. It is stored in our own database (Supabase), is not shared with advertisers, and is never used for ads.</p>
@@ -85,13 +87,17 @@
 
       <h2>4. How We Share Your Information</h2>
       <h3>With Other Users</h3>
-      <p>When you invite someone to collaborate on a project, the other members of that project can see:</p>
+      <p>When you invite someone to a project or a band, the other members can see:</p>
       <ul>
         <li>Your display name and username</li>
         <li>Your profile photo, bio, and listed instruments</li>
-        <li>Content you contribute to that shared project (tabs, recordings)</li>
+        <li>Whether you have BandFrame Pro</li>
+        <li>Content you add to a shared project, such as tabs, lyrics, and saved songs</li>
+        <li>Recordings and imported files you choose to share with them</li>
       </ul>
-      <p>You control who has access to a project through its invite link and can remove members or set them to view-only. Your <strong>email address is never visible to other users</strong> — it is not part of your profile.</p>
+      <p>A new recording in a band project is private: only you can see it until you tap Share. Recordings made before version 1.3.0 are not private: the members of their project can see them. If you use a private recording in the Studio and save the song, the other members can hear it as part of that song.</p>
+      <p>When you share a recording or file, the app downloads it to the other members' phones and keeps it there. Members with edit access can also change the effects on it for everyone. If you later delete it, it is removed from the shared project, but <strong>we cannot remove copies other people already have on their phones</strong>.</p>
+      <p>You control who has access to a project or band through its invite link and can remove members or set them to view-only. Your <strong>email address is never visible to other users</strong> — it is not part of your profile.</p>
       <h3>With Service Providers</h3>
       <p>We use the following third-party services to operate the app:</p>
       <table>
@@ -109,7 +115,16 @@
 
       <h2>5. Data Storage and Security</h2>
       <p>Your data is stored on Supabase infrastructure. Your tabs, projects, and profile data are protected by per-user access rules enforced at the database level, so other users can only access content in projects you have shared with them.</p>
-      <p>Audio recordings and imported files are stored in cloud storage associated with your account and are retrieved through links used by the app. Within a shared project, the people you collaborate with can access the recordings in that project. Because these links are used to stream audio across devices and to your collaborators, treat a project you share as visible to everyone you share it with. All data in transit is protected with industry-standard HTTPS encryption.</p>
+      <p>Where your audio is stored depends on your plan and on what you share:</p>
+      <ul>
+        <li><strong>Free:</strong> new recordings and imported files are kept on your phone. They are stored online only if you share them.</li>
+        <li><strong>BandFrame Pro:</strong> your recordings and imported files are also backed up online. If Pro ends, the backup is kept for 30 days. After that, the app saves a copy to your phone and removes the online one.</li>
+        <li><strong>Shared from a Free account:</strong> the file is stored online so the other members' phones can download it. Once everyone in the project has it, or after 14 days, it is no longer needed online. If a member with Pro or an older version of the app still needs it, it can stay for up to 90 days. The app removes the online file the next time you open it after that.</li>
+        <li><strong>Shared from a Pro account:</strong> the file stays online as part of your backup.</li>
+        <li><strong>Songs you save in the Studio</strong> are stored online on every plan, in projects you own.</li>
+      </ul>
+      <p>Recordings and files that were already online before version 1.3.0 stay online until you delete them or your account.</p>
+      <p>Files stored online are opened through links used by the app. Anyone who has a file's link can open it, so treat what you share as visible to everyone you share it with. All data in transit is protected with industry-standard HTTPS encryption.</p>
       <p>Passwords are never stored by us — authentication is handled by Supabase Auth using secure hashing.</p>
 
       <h2>6. Data Retention and Deletion</h2>
@@ -118,9 +133,10 @@
         <li>Your profile and account information</li>
         <li>All projects, sections, tabs, and notes you created</li>
         <li>All audio recordings and library files you own</li>
+        <li>Bands you created, including their cover pictures</li>
         <li>Your project memberships, invite links, and notifications</li>
       </ul>
-      <p>This deletion is permanent and cannot be undone, except where we are required to retain certain information by law.</p>
+      <p>This deletion is permanent and cannot be undone, except where we are required to retain certain information by law. Copies of recordings and files you shared may remain on the phones of the people you shared them with.</p>
 
       <h2>7. Your Rights</h2>
       <p>You have the right to:</p>
